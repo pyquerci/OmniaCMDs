@@ -1,6 +1,11 @@
 # OmniaCMDs
 
-A Windows desktop app that keeps a session awake and turns ALT + a key, or a mouse button, into any command you choose.
+A Windows desktop app featuring:
+
+- **Anti-Idle**: Simulates human-like input activity to keep sessions awake across RDP, SSH, Windows, and other environments.
+- **Keyboard & Mouse Mapping**: Assign custom actions to ALT + any key or mouse button.
+- **Custom Actions**: Type text, trigger keyboard shortcuts, execute commands, and automate repetitive tasks.
+- **Built-in Tools**: Use integrated utilities such as screenshots, encryption/decryption, and OCR, either standalone or directly through keyboard and mouse mappings.
 
 ---
 
