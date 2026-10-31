@@ -24,16 +24,16 @@ Both work through internal commands, most of them shared. Three are marked *adva
 
 | Command | What it does | Anti Idle | Key Mapper | Type |
 | --- | --- | :---: | :---: | --- |
-| `text` | Types the text you wrote | ● | ● | normal |
-| `shortcut` | Presses a key combination | ● | ● | normal |
-| `clock` | Types the date and time | ● | ● | normal |
-| `load` | Types the contents of a text file | ● | ● | normal |
-| `start` | Opens a file with the program Windows uses for it | | ● | normal |
-| `clipboard` | Types whatever is in the clipboard | | ● | normal |
-| `mouse` | Moves the pointer a little | ● | | normal |
-| `decrypt` | Types a text that is stored encrypted | | ● | advanced |
-| `screenshot` | Captures the screen and saves an image | | ● | advanced |
-| `tesseract` | Captures the screen, reads the text, copies it | | ● | advanced |
+| `text` | Types the text you wrote | ✔ | ✔ | normal |
+| `shortcut` | Presses a key combination | ✔ | ✔ | normal |
+| `clock` | Types the date and time | ✔ | ✔ | normal |
+| `load` | Types the contents of a text file | ✔ | ✔ | normal |
+| `start` | Opens a file with the program Windows uses for it | | ✔ | normal |
+| `clipboard` | Types whatever is in the clipboard | | ✔ | normal |
+| `mouse` | Moves the pointer a little | ✔ | | normal |
+| `decrypt` | Types a text that is stored encrypted | | ✔ | advanced |
+| `screenshot` | Captures the screen and saves an image | | ✔ | advanced |
+| `tesseract` | Captures the screen, reads the text, copies it | | ✔ | advanced |
 
 Advanced commands are also used by two standalone built-in tools:
 
