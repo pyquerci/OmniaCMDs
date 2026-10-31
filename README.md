@@ -6,7 +6,7 @@ A powerful anti-idle and key mapping solution for Windows, with extra built-in t
 
 ## Overview
 
-`OmniaCMDs` is a Windows desktop app made of two modules and two built-in tools. All of them rest on the same set of commands, each command being one action the app can perform. So what tells them apart? A **module** is a main component: it runs on its own, in the background, and is what the software was written for. A **tool** provides a capability of its own, used either by a module, through a command, or by the user, on its own page.
+`OmniaCMDs` is made of two modules and two built-in tools. All of them rest on the same set of commands, each command being one action the app can perform. So what tells them apart? A **module** is a main component: it runs on its own, in the background, and is what the software was written for. A **tool** provides a capability of its own, used either by a module, through a command, or by the user, on its own page.
 
 ---
 
