@@ -3,8 +3,7 @@
 A Windows desktop app featuring:
 
 - **Anti-Idle**: Simulates human-like input activity to keep sessions awake across RDP, SSH, Windows, and other environments.
-- **Keyboard & Mouse Mapping**: Assign custom actions to ALT + any key or mouse button.
-- **Custom Actions**: Type text, trigger keyboard shortcuts, execute commands, and automate repetitive tasks.
+- **Keyboard & Mouse Mapping**: Assign custom actions to ALT + any key or mouse button (type text, trigger keyboard shortcuts, execute commands, and much more).
 - **Built-in Tools**: Use integrated utilities such as screenshots, encryption/decryption, and OCR, either standalone or directly through keyboard and mouse mappings.
 
 ---
