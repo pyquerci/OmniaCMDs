@@ -53,8 +53,9 @@ Short videos, one job each:
 ## Requirements
 
 - Python 3.10+ on Windows 10 or 11
-- Uses standard library modules (xxxxxxxx) plus the following third-party package: `PyQt6`, `ruamel.yaml`, `cryptography`, `keyboard`, `pynput`, `pyperclip`, `pyautogui`, `pygetwindow`, `pytesseract`, `Pillow`
-- Tesseract OCR, only for the `tesseract` command, installed separately with the language packs you need. You can download on [UB-Mannheim](https://github.com/UB-Mannheim/tesseract/wiki) repository here on GitHub.
+- Standard library only for the rest: `base64`, `copy`, `ctypes`, `datetime`, `hashlib`, `io`, `json`, `os`, `pathlib`, `random`, `re`, `sys`, `threading`, `time`, `webbrowser`
+- Third-party packages: `PyQt6`, `ruamel.yaml`, `cryptography`, `keyboard`, `pynput`, `pyperclip`, `pyautogui`, `pygetwindow`, `pytesseract`, `Pillow`
+- Tesseract OCR, only for the `tesseract` command, installed separately with the language packs you need. Download it from the [UB-Mannheim](https://github.com/UB-Mannheim/tesseract/wiki) repository, here on GitHub.
 
 ---
 
