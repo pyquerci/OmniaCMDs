@@ -8,7 +8,7 @@ A powerful anti-idle and key mapping solution for Windows, with extra built-in t
 
 ## Discaimer
 
-This README provides a brief but useful overview of the software, explaining its core functionality and underlying logic. For detailed documentation and precompiled, ready-to-use binaries that do not require Python to be installed, please refer to the official OmniCMDs website.
+This README provides a brief overview of the software and its core functionality, but does not cover every aspect in detail. For comprehensive documentation, further explanations, and to download the precompiled executable (ready to use without requiring Python), please visit the official OmniCMDs website.
 
 ---
 
@@ -40,19 +40,6 @@ Advanced commands are also used by two standalone built-in tools:
 - **Encryption** — Uses Fernet as its sole supported encryption algorithm, providing symmetric encryption based on AES-128-CBC with HMAC-SHA256 authentication. Encrypted values are returned as Base64-encoded strings. The `decrypt` command is part of this tool and is used by the Key Mapper module to retrieve the original plaintext from encrypted values. It helps protect sensitive information by ensuring that plaintext data is encrypted before being stored in the module configuration.
 
 - **Snipping** — Powers the `screenshot` and `tesseract` commands. It allows users to select a specific area of the screen and either save it as an image (screenshot) or extract its text using Tesseract OCR (tesseract), automatically copying the recognized text to the clipboard. Both functions have dedicated configuration options available in the settings.
-
----
-
-## Examples
-
-Short videos, one job each:
-
-| Video | What it shows |
-| --- | --- |
-| [Keeping a remote session awake](https://youtube.com/) | Anti Idle, from first run to a working setup |
-| [Logging in with two keys](https://youtube.com/) | user name and encrypted password on ALT + 1 and ALT + 2 |
-| [Reading text off the screen](https://youtube.com/) | the tesseract command, and what to set before using it |
-| [Groups of mappings](https://youtube.com/) | one set per application, switched while the module runs |
 
 ---
 
