@@ -18,7 +18,6 @@ it features with two main modules:
 
 - **Key Mapper** — assigns actions to ALT + any key and to the middle and side buttons of the mouse: type a text, press a shortcut, open a file, and more.
 
-
 Both work through internal commands, most of them shared. Three are marked *advanced*: they carry enough settings of their own to deserve a page in Settings, and a tool with its own interface.
 
 | Command | What it does | Anti Idle | Key Mapper | Type |
