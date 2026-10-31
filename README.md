@@ -1,18 +1,43 @@
 # OmniaCMDs
 
-A Windows desktop app featuring:
-
-- **Anti-Idle**: Simulates human-like input activity to keep sessions awake across RDP, SSH, Windows, and other environments.
-- **Keyboard & Mouse Mapping**: Assign custom actions to ALT + any key or mouse button (type text, trigger keyboard shortcuts, execute commands, and much more).
-- **Built-in Tools**: Use integrated utilities such as screenshots, encryption/decryption, and OCR, either standalone or directly through keyboard and mouse mappings.
+A powerful anti-idle and key mapping solution for Windows, with built-in tools for screen capture, OCR, and text encryption.
 
 ---
 
 ## Overview
 
-`OmniaCMDs` has two modules. **Anti Idle** repeats a list of actions at a set interval, so a session is never considered idle, and can wait for a given window to be in front. **Key Mapper** listens for ALT + key and for the middle and side buttons of the mouse, and runs the command bound to them.
+`OmniaCMDs` is a Windows desktop app made of two modules and two built-in tools, and the difference between them matters.
 
-Both share the same commands: type a text, paste the clipboard, press a shortcut, write the date and time, pour a file into a form, open a file, capture the screen, read the text inside it. Passwords can be stored encrypted, so a key types them without keeping them in the open.
+A **module** is what the app was written for: it runs on its own, in the background, and does the work. A **tool** was born out of the Key Mapper: three of its commands need settings and a way to try them out, so each got an interface of its own. You can use a tool by hand whenever you like, but it is there first of all to prepare and test what a key will later do without you.
+
+**Modules**
+
+- **Anti Idle** — simulates human-like input to keep sessions awake across RDP, SSH, Windows and anything else. It can be left running and told to act only while a given window or application is in front, so it never gets in the way of what you are doing.
+- **Key Mapper** — assigns actions to ALT + any key and to the middle and side buttons of the mouse: type a text, press a shortcut, open a file, and more. These actions are called commands.
+
+**Commands**
+
+Both modules work through commands, most of them shared. Three are marked *advanced*: they carry enough settings of their own to deserve a page in Settings, and a tool with its own interface.
+
+| Command | What it does | Anti Idle | Key Mapper | Type |
+| --- | --- | :---: | :---: | --- |
+| `text` | Types the text you wrote | ● | ● | normal |
+| `shortcut` | Presses a key combination | ● | ● | normal |
+| `clock` | Types the date and time | ● | ● | normal |
+| `load` | Types the contents of a text file | ● | ● | normal |
+| `start` | Opens a file with the program Windows uses for it | | ● | normal |
+| `clipboard` | Types whatever is in the clipboard | | ● | normal |
+| `mouse` | Moves the pointer a little | ● | | normal |
+| `decrypt` | Types a text that is stored encrypted | | ● | advanced |
+| `screenshot` | Captures the screen and saves an image | | ● | advanced |
+| `tesseract` | Captures the screen, reads the text, copies it | | ● | advanced |
+
+**Tools**
+
+The three advanced commands are also available on their own, with a graphical interface:
+
+- **Encryption** — encrypts and decrypts text with Fernet: AES-128-CBC signed with HMAC-SHA256, a key derived from the SHA-256 of your password, base64 output. There is nothing to configure; the algorithm is fixed.
+- **Snipping** — selects an area of the screen and either saves it as an image or reads its text with Tesseract and puts it in the clipboard.
 
 Nothing is installed and nothing is written outside its own folder, so it runs from a USB stick as well as from `C:\`.
 
