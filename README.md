@@ -10,9 +10,9 @@ OmniaCMDs is built around two main components, called modules, powered by a flex
 
 ---
 
-## Modules
+## Features
 
-There are two of them, each with a job of its own:
+it features with two main modules:
 
 - **Anti Idle** — simulates human-like input to keep sessions awake across RDP, SSH, Windows and anything else. It can run continuously or be configured to activate only when a specific window or application is in focus, ensuring it never interferes with the user normal workflow.
 
@@ -33,15 +33,11 @@ Both work through internal commands, most of them shared. Three are marked *adva
 | `screenshot` | Captures the screen and saves an image | | ● | advanced |
 | `tesseract` | Captures the screen, reads the text, copies it | | ● | advanced |
 
----
+Advanced commands are also used by two built-in tools:
 
-## Tools
+- **Encryption** — it uses `decrypt` command to dencrypt bit it is able also to encrypt which is how you prepare a text to store in a mapping. it uses Fernet AES-128-CBC signed with HMAC-SHA256 blablabla
 
-Each tool stands behind one or more advanced commands and has a page of its own:
-
-- **Encryption** — stands behind `decrypt`, and goes one step further; the command only decrypts, the tool also encrypts, which is how you prepare a text to store in a mapping. Fernet: AES-128-CBC signed with HMAC-SHA256, a key derived from the SHA-256 of your password, base64 output. There is nothing to configure; the algorithm is fixed.
-
-- **Snipping** — stands behind `screenshot` and `tesseract`. Select an area of the screen and it either saves it as an image or reads its text with Tesseract and puts it in the clipboard.
+- **Snipping** — stands behind `screenshot` and `tesseract` commands. Select an area of the screen and it either saves it as an image or reads its text with Tesseract and puts it in the clipboard.
 
 ---
 
@@ -60,10 +56,9 @@ Short videos, one job each:
 
 ## Requirements
 
-- Windows 10 or 11
-- Python 3.11+
-- Third-party packages: `PyQt6`, `ruamel.yaml`, `cryptography`, `keyboard`, `pynput`, `pyperclip`, `pyautogui`, `pygetwindow`, `pytesseract`, `Pillow`
-- [Tesseract OCR](https://github.com/UB-Mannheim/tesseract/wiki), only for the `tesseract` command, installed separately with the language packs you need
+- Python 3.10+ on Windows 10 or 11
+- Uses standard library modules (xxxxxxxx) plus the following third-party package: `PyQt6`, `ruamel.yaml`, `cryptography`, `keyboard`, `pynput`, `pyperclip`, `pyautogui`, `pygetwindow`, `pytesseract`, `Pillow`
+- [Tesseract OCR](https://github.com/UB-Mannheim/tesseract/wiki), only for the `tesseract` command, installed separately with the language packs you need.
 
 ---
 
@@ -72,16 +67,9 @@ Short videos, one job each:
 ```
 git clone https://github.com/pyquerci/OmniaCMDs.git
 cd OmniaCMDs
-pip install PyQt6 ruamel.yaml cryptography keyboard pynput pyperclip pyautogui pygetwindow pytesseract Pillow
 ```
 
-No installation required. Run it with:
-
-```
-pythonw main.pyw
-```
-
-The app writes its configuration in `config/` the first time it starts. Delete any of those files and a fresh copy appears on the next start.
+Install the third-party packages via pip and run it directly with Python.
 
 ---
 
@@ -103,8 +91,9 @@ This project is licensed under the **GNU General Public License v3.0 (GPLv3)**. 
 
 If you value the work and want to help support its development, feel free to make a donation. Your support will be greatly appreciated:
 
-- PayPal: <https://paypal.me/pyquerci>
-- Bank transfer, with no fees on either side:
+- PayPal: https://paypal.me/pyquerci
+- Buy Me a Coffee: https://buymeacoffee.com/pyquerci
+- Bank transfer (no fees):
   - IBAN: `IT60Y0347501605000338088206`
   - BIC/SWIFT: `INGBITD1XXX`
   - Account holder: Andrea Querci
