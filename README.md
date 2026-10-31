@@ -6,18 +6,25 @@ A powerful anti-idle and key mapping solution for Windows, with built-in tools f
 
 ## Overview
 
-`OmniaCMDs` is a Windows desktop app made of two modules and two built-in tools, and the difference between them matters.
+`OmniaCMDs` is a Windows desktop app made of two modules and two built-in tools. All of them rest on the same set of commands, each command being one action the app can perform. So what tells them apart?
 
-A **module** is what the app was written for: it runs on its own, in the background, and does the work. A **tool** was born out of the Key Mapper: three of its commands need settings and a way to try them out, so each got an interface of its own. You can use a tool by hand whenever you like, but it is there first of all to prepare and test what a key will later do without you.
+A **module** is a main component: it runs on its own, in the background, and is what the software was written for.
 
-**Modules**
+A **tool** provides a capability of its own, used either by a module, through a command, or by the user, on its own page.
+
+Nothing is installed and nothing is written outside its own folder, so it runs from a USB stick as well as from `C:\`.
+
+---
+
+## Modules
+
+There are two of them, each with a job of its own:
 
 - **Anti Idle** — simulates human-like input to keep sessions awake across RDP, SSH, Windows and anything else. It can be left running and told to act only while a given window or application is in front, so it never gets in the way of what you are doing.
+
 - **Key Mapper** — assigns actions to ALT + any key and to the middle and side buttons of the mouse: type a text, press a shortcut, open a file, and more. These actions are called commands.
 
-**Commands**
-
-Both modules work through commands, most of them shared. Three are marked *advanced*: they carry enough settings of their own to deserve a page in Settings, and a tool with its own interface.
+Both work through commands, most of them shared. Three are marked *advanced*: they carry enough settings of their own to deserve a page in Settings, and a tool with its own interface.
 
 | Command | What it does | Anti Idle | Key Mapper | Type |
 | --- | --- | :---: | :---: | --- |
@@ -32,14 +39,15 @@ Both modules work through commands, most of them shared. Three are marked *advan
 | `screenshot` | Captures the screen and saves an image | | ● | advanced |
 | `tesseract` | Captures the screen, reads the text, copies it | | ● | advanced |
 
-**Tools**
+---
 
-The three advanced commands are also available on their own, with a graphical interface:
+## Tools
 
-- **Encryption** — encrypts and decrypts text with Fernet: AES-128-CBC signed with HMAC-SHA256, a key derived from the SHA-256 of your password, base64 output. There is nothing to configure; the algorithm is fixed.
-- **Snipping** — selects an area of the screen and either saves it as an image or reads its text with Tesseract and puts it in the clipboard.
+Each tool stands behind one or more advanced commands and has a page of its own, where you can use it by hand:
 
-Nothing is installed and nothing is written outside its own folder, so it runs from a USB stick as well as from `C:\`.
+- **Encryption** — stands behind `decrypt`, and goes one step further: the command only decrypts, the tool also encrypts, which is how you prepare a text to store in a mapping. Fernet: AES-128-CBC signed with HMAC-SHA256, a key derived from the SHA-256 of your password, base64 output. There is nothing to configure; the algorithm is fixed.
+
+- **Snipping** — stands behind `screenshot` and `tesseract`. Select an area of the screen and it either saves it as an image or reads its text with Tesseract and puts it in the clipboard.
 
 ---
 
