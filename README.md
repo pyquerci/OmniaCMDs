@@ -1,6 +1,6 @@
 # OmniaCMDs
 
-A powerful anti-idle and key mapping solution for Windows, with built-in tools for screen capture, OCR, and text encryption.
+A powerful anti-idle and key mapping solution for Windows, with extra built-in tools for screen capture, OCR, and text encryption.
 
 ---
 
