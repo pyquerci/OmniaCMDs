@@ -54,7 +54,7 @@ Short videos, one job each:
 
 - Python 3.10+ on Windows 10 or 11
 - Uses standard library modules (xxxxxxxx) plus the following third-party package: `PyQt6`, `ruamel.yaml`, `cryptography`, `keyboard`, `pynput`, `pyperclip`, `pyautogui`, `pygetwindow`, `pytesseract`, `Pillow`
-- [Tesseract OCR](https://github.com/UB-Mannheim/tesseract/wiki), only for the `tesseract` command, installed separately with the language packs you need.
+- Tesseract OCR, only for the `tesseract` command, installed separately with the language packs you need. You can download on [UB-Mannheim](https://github.com/UB-Mannheim/tesseract/wiki) repository here on GitHub.
 
 ---
 
