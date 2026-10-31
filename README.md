@@ -2,23 +2,19 @@
 
 A powerful anti-idle and key mapping solution for Windows, with extra built-in tools for screen capture, OCR, and text encryption.
 
+This README provides a brief but useful overview of the software, explaining its core functionality and underlying logic. For detailed documentation and precompiled, ready-to-use binaries that do not require Python to be installed, please refer to the official OmniCMDs website.
+
 ---
 
 ## Overview
 
-OmniaCMDs is built around two main components, called modules, powered by a flexible set of basic and advanced internal commands. It also includes two built-in tools, powered by advanced commands and fully usable as standalone utilities.
-
----
-
-## Features
-
-it features with two main modules:
+OmniaCMDs is built around two main components, called modules:
 
 - **Anti Idle** — simulates human-like input to keep sessions awake across RDP, SSH, Windows and anything else. It can run continuously or be configured to activate only when a specific window or application is in focus, ensuring it never interferes with the user normal workflow.
 
 - **Key Mapper** — assigns actions to ALT + any key and to the middle and side buttons of the mouse: type a text, press a shortcut, open a file, and more.
 
-Both work through internal commands, most of them shared. Three are marked *advanced*: they carry enough settings of their own to deserve a page in Settings, and a tool with its own interface.
+Both work through internal commands, most of them shared. Three are marked *advanced* because they carry enough settings of their own to deserve a page in Settings:
 
 | Command | What it does | Anti Idle | Key Mapper | Type |
 | --- | --- | :---: | :---: | --- |
@@ -33,11 +29,11 @@ Both work through internal commands, most of them shared. Three are marked *adva
 | `screenshot` | Captures the screen and saves an image | | ● | advanced |
 | `tesseract` | Captures the screen, reads the text, copies it | | ● | advanced |
 
-Advanced commands are also used by two built-in tools:
+Advanced commands are also used by two standalone built-in tools:
 
-- **Encryption** — it uses `decrypt` command to dencrypt bit it is able also to encrypt which is how you prepare a text to store in a mapping. it uses Fernet AES-128-CBC signed with HMAC-SHA256 blablabla
+- **Encryption** — Uses Fernet as its sole supported encryption algorithm, providing symmetric encryption based on AES-128-CBC with HMAC-SHA256 authentication. Encrypted values are returned as Base64-encoded strings. The `decrypt` command is part of this tool and is used by the Key Mapper module to retrieve the original plaintext from encrypted values. It helps protect sensitive information by ensuring that plaintext data is encrypted before being stored in the module configuration.
 
-- **Snipping** — stands behind `screenshot` and `tesseract` commands. Select an area of the screen and it either saves it as an image or reads its text with Tesseract and puts it in the clipboard.
+- **Snipping** — Powers the `screenshot` and `tesseract` commands. It allows users to select a specific area of the screen and either save it as an image (screenshot) or extract its text using Tesseract OCR (tesseract), automatically copying the recognized text to the clipboard. Both functions have dedicated configuration options available in the settings.
 
 ---
 
@@ -70,14 +66,6 @@ cd OmniaCMDs
 ```
 
 Install the third-party packages via pip and run it directly with Python.
-
----
-
-## Documentation
-
-**[omniacmds.example.com](https://omniacmds.example.com)**
-
-Every command, every setting, every message the app can write, in English, Italian and Spanish — and the **compiled Windows executable**, which needs no Python at all.
 
 ---
 
