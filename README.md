@@ -4,6 +4,10 @@ A powerful anti-idle and key mapping solution for Windows, with extra built-in t
 
 ![OmniaCMDs demo](demo.png)
 
+---
+
+## Discaimer
+
 This README provides a brief but useful overview of the software, explaining its core functionality and underlying logic. For detailed documentation and precompiled, ready-to-use binaries that do not require Python to be installed, please refer to the official OmniCMDs website.
 
 ---
