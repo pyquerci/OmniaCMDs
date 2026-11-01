@@ -59,14 +59,16 @@ Advanced commands are also used by two standalone built-in tools:
 
 ---
 
-## Installation
+## Installation and Run
 
 ```
 git clone https://github.com/pyquerci/OmniaCMDs.git
 cd OmniaCMDs
+pip install PyQt6 ruamel.yaml cryptography keyboard pynput pyperclip pyautogui pygetwindow pytesseract Pillow
+pythonw main.pyw
 ```
 
-Install the third-party packages via pip and run it directly with Python.
+Double-clicking `main.pyw` works too, and is the easier way. The app itself needs no installation. Tesseract OCR is installed separately, and only if you plan to use the `tesseract` command.
 
 ---
 
