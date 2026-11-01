@@ -16,7 +16,7 @@ This README provides a brief overview of the software and its core functionality
 
 OmniaCMDs is built around two main components, called modules:
 
-- **Anti Idle** — simulates human-like input to keep sessions awake across RDP, SSH, Windows and other environments where periodic user input is required to prevent inactivity or timeouts. It can run continuously or be configured to activate only when a specific window or application is in focus, ensuring it never interferes with the user normal workflow.
+- **Anti Idle** — simulates human-like input to keep sessions active in any environment where periodic user input is required to prevent inactivity or timeouts. It can run continuously or be configured to activate only when a specific window or application is in focus, ensuring it never interferes with the user's normal workflow.
 
 - **Key Mapper** — assigns actions to ALT + any key of the keyboard and to the middle and side buttons of the mouse (type a text, press a shortcut, open a file, and more).
 
