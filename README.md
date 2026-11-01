@@ -36,11 +36,11 @@ Both work through internal commands, most of them shared. Three are marked as *a
 | `clock` | Types the date and time | ✔ | ✔ | normal |
 | `load` | Types the contents of a text file | ✔ | ✔ | normal |
 | `start` | Opens a file with the program Windows uses for it | | ✔ | normal |
-| `clipboard` | Types whatever is in the clipboard | | ✔ | normal |
+| `clipboard` | Types the text saved in the clipboard | | ✔ | normal |
 | `mouse` | Moves the pointer a little | ✔ | | normal |
 | `decrypt` | Types a text that is stored encrypted | | ✔ | advanced |
 | `screenshot` | Captures the screen and saves an image | | ✔ | advanced |
-| `tesseract` | Captures the screen, reads the text, copies it | | ✔ | advanced |
+| `tesseract` | Captures the screen, reads the text and save it in the clipboard | | ✔ | advanced |
 
 Advanced commands are also used by two standalone built-in tools:
 
