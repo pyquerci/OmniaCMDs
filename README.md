@@ -65,7 +65,7 @@ Install the third-party packages via pip and run it directly with Python.
 
 ## License
 
-This project is licensed under the **GNU General Public License v3.0 (GPLv3)**. You are free to use, modify, and distribute this software under the terms of that license. See the [LICENSE](https://github.com/pyquerci/OmniaCMDs/blob/main/LICENSE)v file for the full license text.
+This project is licensed under the **GNU General Public License v3.0 (GPLv3)**. You are free to use, modify, and distribute this software under the terms of that license. See the [LICENSE](https://github.com/pyquerci/OmniaCMDs/blob/main/LICENSE) file for the full license text.
 
 ---
 
