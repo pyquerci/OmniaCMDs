@@ -20,7 +20,7 @@ OmniaCMDs is built around two main components, called modules:
 
 - **Key Mapper** — assigns actions to ALT + any key of the keyboard and to the middle and side buttons of the mouse (type a text, press a shortcut, open a file, and more).
 
-Both work through internal commands, most of them shared. Three are marked *advanced* because they carry enough settings of their own to deserve a page in Settings:
+Both work through internal commands, most of them shared. Three are marked as *advanced* because they carry enough settings of their own to deserve a page in Settings:
 
 | Command | What it does | Anti Idle | Key Mapper | Type |
 | --- | --- | :---: | :---: | --- |
