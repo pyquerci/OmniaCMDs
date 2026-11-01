@@ -1,0 +1,10 @@
+PyQt6
+ruamel.yaml
+cryptography
+keyboard
+pynput
+pyperclip
+pyautogui
+pygetwindow
+pytesseract
+Pillow
