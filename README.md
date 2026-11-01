@@ -1,4 +1,8 @@
 # OmniaCMDs
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?style=flat-square&logo=windows&logoColor=white)](https://omniacmds.querci.ovh)
+[![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Website](https://img.shields.io/badge/docs-omniacmds.querci.ovh-1f7a3d?style=flat-square)](https://omniacmds.querci.ovh)
 
 A powerful anti-idle and key mapping solution for Windows, with extra built-in tools for screen capture, OCR, and text encryption.
 
@@ -73,9 +77,13 @@ This project is licensed under the **GNU General Public License v3.0 (GPLv3)**. 
 
 If you value the work and want to help support its development, feel free to make a donation. Your support will be greatly appreciated:
 
-- PayPal: https://paypal.me/pyquerci
-- Buy Me a Coffee: https://buymeacoffee.com/pyquerci
-- Bank transfer (no fees):
-  - IBAN: `IT60Y0347501605000338088206`
-  - BIC/SWIFT: `INGBITD1XXX`
-  - Account holder: Andrea Querci
+[![PayPal](https://img.shields.io/badge/PayPal-donate-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/pyquerci)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/pyquerci)
+
+**Bank transfer** — no fees on either side, every cent arrives.
+
+| Field | Value |
+| --- | --- |
+| IBAN | `IT60Y0347501605000338088206` |
+| BIC/SWIFT | `INGBITD1XXX` |
+| Account holder | Andrea Querci |
