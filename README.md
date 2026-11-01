@@ -62,9 +62,9 @@ Advanced commands are also used by two standalone built-in tools:
 ## Installation and Run
 
 ```
+pip install PyQt6 ruamel.yaml cryptography keyboard pynput pyperclip pyautogui pygetwindow pytesseract Pillow
 git clone https://github.com/pyquerci/OmniaCMDs.git
 cd OmniaCMDs
-pip install PyQt6 ruamel.yaml cryptography keyboard pynput pyperclip pyautogui pygetwindow pytesseract Pillow
 pythonw main.pyw
 ```
 
