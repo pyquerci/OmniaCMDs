@@ -46,7 +46,7 @@ Advanced commands are also used by two standalone built-in tools:
 
 - **Encryption** — Uses Fernet as its sole supported encryption algorithm, providing symmetric encryption based on AES-128-CBC with HMAC-SHA256 authentication. Encrypted values are returned as Base64-encoded strings. The `decrypt` command is part of this tool and is used by the Key Mapper module to retrieve the original plaintext from encrypted values. It helps protect sensitive information by ensuring that plaintext data is encrypted before being stored in the module configuration.
 
-- **Snipping** — Powers the `screenshot` and `tesseract` commands. It allows users to select a specific area of the screen and either save it as an image (screenshot) or extract its text using Tesseract OCR (tesseract), automatically copying the recognized text to the clipboard. Both functions have dedicated configuration options available in the Settings.
+- **Snipping** — Powers the `screenshot` and `tesseract` commands. It allows users to select a specific area of the screen and either save it as an image (screenshot) or extract its text using Tesseract OCR, automatically copying the recognized text to the clipboard. Both functions have dedicated configuration options available in the Settings.
 
 ---
 
