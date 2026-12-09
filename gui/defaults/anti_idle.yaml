@@ -1,0 +1,36 @@
+MAIN:
+  shortcuts:
+    resume/pause: alt+f1 # alt+<key>
+    stop: alt+f2 # alt+<key>
+  repeat:
+    type: sec
+    time: 30
+    random: false
+  focus:
+    window_title_check: include # {name | include}
+    window_titles:
+    - VDI
+    - Word
+  sound:
+    state: true
+    set: default
+INPUT:
+  send:
+    1:
+      cmd: text
+      str: "ciao a tutti\n"
+    2:
+      cmd: mouse
+    3:
+      cmd: clock
+      format: '%H:%M:%S'
+  delay:
+    character:
+      type: ms
+      time: 150
+    line:
+      type: ms
+      time: 150
+    element:
+      type: sec
+      time: 2

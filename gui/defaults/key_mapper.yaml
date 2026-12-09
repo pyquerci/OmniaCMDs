@@ -1,0 +1,85 @@
+MAIN:
+  mapping:
+    group: DEFAULT
+  shortcuts:
+    stop: alt+f3
+  sound:
+    state: true
+    set: default
+GROUPS:
+  DEFAULT:
+    mouse:
+      mb3:
+        cmd: text
+        str: admin
+      mb3_1:
+        cmd: decrypt
+        str: gAAAAABq57KkcqOwRMtRm0dMwdiXbODKjhQ5AprMxAG_JO5KpszxWdgBr9SqfT9f-uW4cZmj8NNX487nEGj-QX_NL-2ZT3ZXmQ==
+      mb3_2:
+        cmd: clipboard
+      x1: {}
+      x2: {}
+    keyboard:
+      alt+1:
+        cmd: text
+        str: admin
+      alt+2:
+        cmd: decrypt
+        str: gAAAAABq57KkcqOwRMtRm0dMwdiXbODKjhQ5AprMxAG_JO5KpszxWdgBr9SqfT9f-uW4cZmj8NNX487nEGj-QX_NL-2ZT3ZXmQ==
+      alt+3:
+        cmd: clipboard
+      alt+4:
+        cmd: shortcut
+        shortcut: Win + Shift + S
+      alt+5:
+        cmd: shortcut
+        shortcut: Ctrl + V
+      alt+6:
+        cmd: screenshot
+        option: DEFAULT
+      alt+7:
+        cmd: tesseract
+        option: DEFAULT
+      alt+8:
+        cmd: start
+        file: .\data\style\sounds\default\start.mp3
+      alt+9:
+        cmd: load
+        file: .\data\tmp\example.txt
+      alt+0:
+        cmd: clock
+        format: '%Y-%m-%d_%H:%M:%S:%f'
+      alt+o: {}
+      alt+i: ''
+    delay:
+      character:
+        type: ms
+        time: 10
+      line:
+        type: sec
+        time: 10
+      fast: true
+  TEST:
+    mouse:
+      mb3:
+        cmd: clipboard
+      mb3_1:
+        cmd: shortcut
+        shortcut: Win + Shift + S
+      mb3_2: {}
+      x1: {}
+      x2: {}
+    keyboard:
+      alt+1:
+        cmd: clipboard
+      alt+2:
+        cmd: shortcut
+        shortcut: Win + Shift + S
+    delay:
+      character:
+        type: ms
+        time: 0
+      line:
+        type: ms
+        time: 0
+      fast: true

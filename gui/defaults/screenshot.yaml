@@ -1,0 +1,14 @@
+SCREENSHOT:
+  hide_gui: true
+  sound:
+    state: true
+    file: .\data\style\sounds\default\snipping.mp3
+  OPTIONS:
+    DEFAULT:
+      full_screen: false
+      folder: .\data\tmp\screenshot
+      file_name: _region.png
+    TEST:
+      full_screen: true
+      folder: .\data\tmp\screenshot
+      file_name: _fullscreen.png

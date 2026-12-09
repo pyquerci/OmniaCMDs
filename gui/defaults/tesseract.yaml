@@ -1,0 +1,21 @@
+TESSERACT:
+  hide_gui: true
+  sound:
+    state: true
+    file: .\data\style\sounds\default\snipping.mp3
+  config:
+    language: eng # language pack name installed
+    command: --psm 3 --oem 3
+    exe: C:\Program Files\Tesseract-OCR\tesseract.exe
+  OPTIONS:
+    DEFAULT:
+      replace:
+      - ['', '']
+      header: ''
+      trail: ''
+    TEST:
+      replace:
+      - [A, a]
+      - ['1', '2']
+      header: header_
+      trail: _trail
