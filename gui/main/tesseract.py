@@ -96,7 +96,7 @@ class TesseractPage(QWidget):
     def _option_group(self) -> Group:
         self.option = OptionPicker()
         self.option.switched.connect(self._switch)
-        self.option.listed.connect(self._changed)
+        self.option.listed.connect(self._listed)
         self.option.renamed.connect(self._rename)
         self.row_option = SettingRow(self.option)
         self.header = QLineEdit()
@@ -164,7 +164,7 @@ class TesseractPage(QWidget):
         values = self._options().get(name) or dict(EMPTY)
         self.header.setText(str(values.get("header", "") or ""))
         self.trail.setText(str(values.get("trail", "") or ""))
-        self.replace.set_values([list(p) for p in (values.get("replace") or [])])
+        self.replace.set_values([list(p) for p in (values.get("replace") or [["", ""]])])
         self._loading = False
 
     def _rename(self, old, new):
@@ -179,8 +179,14 @@ class TesseractPage(QWidget):
             self._collect_option()
             self._show(name)
 
+    def _listed(self):
+        options = self._options()
+        for name in [n for n in options if n not in self.option.names()]:
+            del options[name]
+        self._changed()
+
     def _collect_option(self):
-        if not self._option:
+        if self._option not in self.option.names():
             return
         values = self._options().setdefault(self._option, dict(EMPTY))
         values["replace"] = self.replace.values()
