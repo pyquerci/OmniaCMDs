@@ -15,7 +15,7 @@ A powerful anti-idle and key mapping solution for Windows, with extra built-in t
 
 ## Overview
 
-This README only explains how to install the dependencies and how to run the program via Python. For everything else, including comprehensive documentation, please visit the official [website](https://omniacmds.querci.ovh/).
+This README only explains how to install the dependencies and how to run the program via Python. For everything else, including comprehensive documentation, please visit the [official website](https://omniacmds.querci.ovh/).
 
 ---
 
